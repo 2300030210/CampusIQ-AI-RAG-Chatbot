@@ -1,0 +1,11 @@
+validation_id,question,expected_source_id
+V001,Which documents do applicants upload?,FAQ_002
+V002,How much attendance is required?,FAQ_101
+V003,How long can a normal library book be borrowed?,FAQ_113
+V004,How can I live at the university residence?,FAQ_051
+V005,Which ways can I pay?,FAQ_033
+V006,Where are student clubs?,FAQ_151
+V007,Where can I check the academic year?,FAQ_131
+V008,How do I prove I am a student?,FAQ_171
+V009,How do internships work?,FAQ_081
+V010,What is the real CEO of KL University?,
